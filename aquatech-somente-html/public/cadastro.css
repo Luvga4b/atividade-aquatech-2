@@ -1,0 +1,227 @@
+/* ---- ESTILOS GERAIS ---- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+}
+
+/* ---- HEADER E FOOTER (COMUNS A TODAS AS PÁGINAS) ---- */
+.header {
+    background-color: #0c2d48;
+    color: #ffffff;
+    border-bottom: 3px solid #145da0;
+}
+
+.header .container {
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+}
+
+.header .titulo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.header .navbar {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 16px;
+}
+
+.header .navbar li {
+    color: #b1d4e0;
+}
+
+.header .navbar a {
+    color: #b1d4e0;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.header .navbar a:hover {
+    color: #ffffff;
+}
+
+.header .navbar .agora a {
+    color: #ffffff;
+    font-weight: bold;
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 5px;
+}
+
+.footer {
+    background-color: #0c2d48;
+    color: #b1d4e0;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.footer .container {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer h4 {
+    margin: 0 0 10px 0;
+    font-weight: 400;
+}
+
+.footer .version {
+    font-size: 12px;
+    background-color: #145da0;
+    color: #fff;
+    padding: 3px 8px;
+    border-radius: 10px;
+}
+
+/* ---- ESTILOS DA PÁGINA INICIAL (BANNER, SOCIAL) ---- */
+.banner {
+    background-image: url('https://images.unsplash.com/photo-1509316975850-ff9c5debad9d?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner p {
+    font-size: 36px;
+    font-weight: 300;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.banner span {
+    font-weight: 700;
+}
+
+.social {
+    padding: 80px 0;
+    background-color: #ffffff;
+}
+
+.social .boxes {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 40px;
+    width: 100%;
+}
+
+.social .box {
+    flex-basis: 30%;
+    text-align: center;
+    padding: 30px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.social .box img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+    background-color: #145da0;
+    border-radius: 50%;
+}
+
+.social .box h4 {
+    font-size: 22px;
+    color: #0c2d48;
+    margin-bottom: 15px;
+}
+
+/* ---- ESTILOS DA PÁGINA DE LOGIN/CADASTRO ---- */
+.login {
+    height: calc(100vh - 80px - 91px); /* Altura da tela menos header e footer */
+    background-image: url('https://images.unsplash.com/photo-1509316975850-ff9c5debad9d?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login .container {
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 400px;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card h2 {
+    color: #0c2d48;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.formulario {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.campo span {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.campo input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.campo input:focus {
+    outline: 2px solid #145da0;
+    border-color: #145da0;
+}
+
+.botao {
+    background-color: #145da0;
+    color: white;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.botao:hover {
+    background-color: #0c2d48;
+}
